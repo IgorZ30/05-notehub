@@ -5,7 +5,7 @@ import type { FormikHelpers } from "formik";
 import * as Yup from "yup";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { createNote } from "../services/noteService";
-import type { NoteTag } from "../types/note";
+import type { NoteTag } from "../../types/note";
 const NOTE_TAGS: NoteTag[] = [
   "Todo",
   "Work",
